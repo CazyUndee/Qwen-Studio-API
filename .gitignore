@@ -1,5 +1,49 @@
+```
+# Dependencies
 node_modules/
-.sisyphus/
-.claude/
-..wrangler/
-test-reasoning-compat.js
+
+# Editor/IDE files
+.vscode/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Build artifacts
+dist/
+build/
+*.js.map
+
+# Python artifacts (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Package manager caches
+.npm/
+.yarn/
+.pnpm-store/
+
+# OS generated files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
