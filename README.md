@@ -9,7 +9,7 @@ pinned: false
 
 # Qwen2API
 
-[中文文档](README_ZH.md) | English
+English | [中文](README_ZH.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 A proxy service that converts Qwen Chat to an OpenAI-compatible API.
 
