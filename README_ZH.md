@@ -1,6 +1,6 @@
 # Qwen2API
 
-中文 | [English](README.md)
+[English](README.md) | 中文 | [日本語](README_JA.md) | [한국어](README_KO.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Русский](README_RU.md) | [Português](README_PT.md)
 
 将 Qwen Chat 转换为 OpenAI 兼容的 API 代理服务。
 
@@ -25,6 +25,13 @@ docker build -t qwen2api .
 # 运行容器
 docker run -d -p 8765:8765 -e API_TOKENS=your_token qwen2api
 ```
+
+### Hugging Face Spaces (Docker)
+
+1. 在 Hugging Face 上创建一个新的 **Docker** Space。
+2. 将本仓库推送到该 Space。
+3. 可选：在 Space 的 Variables/Secrets 中设置 `API_TOKENS`。
+4. 容器模式下应用监听 `7860` 端口（`Dockerfile` 中已配置）。
 
 ### Vercel
 
@@ -104,7 +111,7 @@ wrangler deploy
 | `CHAT_DETAIL_LOG` | 是否开启详细对话/上传日志（`true/1/on/yes` 开启，默认关闭） | 否 |
 | `JSON_BODY_LIMIT` | Express JSON 请求体大小上限（默认 `20mb`，仅本地/Docker 的 Express 运行时生效） | 否 |
 
-> **注意：** `ENABLE_SEARCH` 已不推荐使用。当前版本仍兼容读取该变量（`true` 时启用 `search`，否则使用 `t2t`），后续版本可能移除，请尽量不要依赖。
+> **注意：** 当前版本所有模型默认启用联网搜索，`ENABLE_SEARCH` 变量已弃用。
 >
 > **安全提示（API_TOKENS）：** 如果未配置 `API_TOKENS`，服务将允许无鉴权访问所有接口（`/v1/models`、`/v1/chat/completions` 等）。公网部署时强烈建议设置至少一个 token，并通过 `Authorization: Bearer <token>` 访问。
 
